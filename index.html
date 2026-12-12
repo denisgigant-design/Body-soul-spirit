@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#041217">
+<title>Unveiled 2 — Body, Soul &amp; Spirit</title>
+<meta name="description" content="Explore the creation of a living soul, trace body and spirit through Scripture, and discover the tree of life in this interactive Bible study.">
+<link rel="icon" href="seal.svg">
+<link rel="preload" href="fonts/CormorantGaramond_400Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="art/breath.jpg" as="image">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.mjs"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.7Q7 3.2 8.5 4.1L20 11.1Q21.4 12 20 12.9L8.5 19.9Q7 20.8 7 19.3Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 2 1.5 4v15q5-2 10.5 1 5.5-3 10.5-1V4Q17 2 12 6v14M4 8q2-1 5 1m6 0q3-2 5-1"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m1.5 7 10.5-5 10.5 5L12 12 1.5 7Zm0 5 10.5 5 10.5-5m-21 5 10.5 5 10.5-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></symbol>
+<symbol id="rotate" viewBox="0 0 24 24"><path d="M10 19C-3 18-1 7 12 7c14 0 14 11 2 12l3-3m-3 3 3 3M12 2v10"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 0C11 9 10 11 0 12c10 1 11 3 12 12 1-9 2-11 12-12C14 11 13 9 12 0" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>
+<header id="bar">
+<a class="brand" href="#home" aria-label="Unveiled 2 home"><img src="seal.svg" alt=""><span>Unveiled<sup>2</sup></span></a>
+<nav id="links"><a href="#home" aria-current="location">Overview</a><a href="#anatomy">The Three</a><a href="#scripture">Scripture</a><a href="#tree">Tree of Life</a></nav>
+<div class="tools"><button id="sound" aria-label="Turn sound on" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="audioText">Sound off</span></button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button></div>
+</header>
+<main>
+<section id="home">
+<div class="painting"><img src="art/breath.jpg" alt="Golden roots rise from a man's heart through his face, above a river winding through the mountains." fetchpriority="high"></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="heroCopy">
+<div class="kicker"><b></b>A biblical exploration</div>
+<h1>Body, Soul<br><em>&amp;</em> Spirit</h1>
+<p>Three distinct parts. One living soul.</p>
+<div class="actions"><a class="gold" href="#anatomy"><svg><use href="#layers"/></svg>Explore the layers</a><button class="watch" data-film><span><svg><use href="#play"/></svg></span>Watch film</button></div>
+</div>
+<div class="heroBase">
+<a href="#journey" class="scroll"><span></span>Scroll to discover</a>
+<button class="quotation" data-ref="Genesis 2:7"><span>“And man became a living soul.”</span><small>Genesis 2:7</small></button>
+</div>
+</section>
+<section id="journey" aria-label="Film controlled by scrolling">
+<div class="screen">
+<video id="scrub" playsinline muted preload="metadata" poster="art/breath.jpg" src="film/unveiled.mp4" aria-label="The breath of life, three parts of one person, and a tree growing from a seed"></video>
+<div class="scene"><small id="sceneRef">Genesis 2:7</small><h2 id="sceneTitle">The breath of life</h2><div class="track"><i></i></div></div>
+<a class="skip" href="#anatomy">Skip film</a>
+</div>
+</section>
+<section id="anatomy" class="study">
+<div class="intro">
+<div class="kicker"><b></b>The three</div><h2 id="partTitle">One living soul</h2>
+<div class="parts"><button data-part="all" aria-pressed="true">All</button><button data-part="body">Body</button><button data-part="soul">Soul</button><button data-part="spirit">Spirit</button><button data-part="flesh">Flesh</button></div>
+</div>
+<div class="model">
+<canvas id="figure" tabindex="0" role="group" aria-label="Rotatable hologram. Drag or use left and right arrow keys to rotate. Tap a figure to study it."></canvas>
+<div id="labels"></div>
+<div class="modelButtons"><button id="spin"><svg><use href="#rotate"/></svg>Rotate 360°</button><button id="split"><svg><use href="#layers"/></svg>Unite layers</button></div>
+</div>
+<div class="details" aria-live="polite"><p id="partCopy"></p><p id="partDeep"></p><div class="refs" id="partRefs"></div><div class="pathway" id="pathway"></div></div>
+</section>
+<section id="choice">
+<img src="art/three.jpg" loading="lazy" alt="Blue, gold and white figures stand together above a mountain lake.">
+<div class="choiceCopy"><div class="kicker"><b></b>The inward struggle</div><h2>Which voice will<br>you follow?</h2>
+<div id="situation"></div><div class="answers" id="choices"></div>
+</div></section>
+<section id="scripture">
+<div class="sectionHead"><div><div class="kicker"><b></b>King James Version</div><h2>Explore Scripture</h2></div><button id="quizOpen" class="outline"><svg><use href="#spark"/></svg>Test your discernment</button></div>
+<div class="reader">
+<div class="browse">
+<label for="query" class="search"><svg><use href="#search"/></svg><input id="query" type="search" placeholder="John 3:6 or a phrase" autocomplete="off" aria-label="Search the King James Bible"></label>
+<div id="filters" class="parts"><button data-filter="all" aria-pressed="true">All</button><button data-filter="body">Body</button><button data-filter="soul">Soul</button><button data-filter="spirit">Spirit</button><button data-filter="flesh">Flesh</button></div>
+<small id="count"></small><div class="list" id="verseList"></div>
+</div>
+<article id="passage">
+<div class="verseHead"><h3 id="reference"></h3><span>KJV</span></div>
+<blockquote id="verse"></blockquote>
+<div id="key"></div><div id="note"></div>
+<div class="readerControls"><button id="prev">Previous verse</button><button id="next">Next verse</button></div>
+</article>
+<div class="map"><canvas id="verseModel" role="group" tabindex="0" aria-label="Verse illustration. Drag or use left and right arrow keys to rotate."></canvas><div id="mapNames"></div></div>
+</div>
+</section>
+<section id="tree">
+<div class="canopy">
+<img src="art/tree.jpg" loading="lazy" alt="The tree of life beside living water, its crown filled with golden fruit.">
+<div id="seeds"></div>
+</div>
+<div class="treeIntro"><small>From seed to fruit</small><h2>Tree of Life</h2><span id="progress"></span></div>
+<div class="treeText" aria-live="polite"><div id="treeCopy"></div><div id="treeLinks" class="refs"></div></div>
+</section>
+</main>
+<footer><a href="#home" class="brand"><img src="seal.svg" alt="">Unveiled<sup>2</sup></a><button id="about">About this study</button><a href="#home">Back to top</a></footer>
+<dialog id="film"><button class="close" aria-label="Close film"><svg><use href="#close"/></svg></button>
+<video id="movie" playsinline controls preload="none" poster="art/breath.jpg" src="film/unveiled.mp4" aria-label="Unveiled 2, the 17-second film"></video>
+<div class="chapterButtons"><button data-time="0">Breath</button><button data-time="6">The three</button><button data-time="12">Life</button></div>
+</dialog>
+<dialog id="sheet"><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button><div id="content"></div></dialog>
+</body></html>
